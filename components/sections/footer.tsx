@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { content } from '@/content/ar';
-import { Twitter, Instagram, Facebook, Mail, Phone } from 'lucide-react';
+import { Instagram, Facebook, Mail, Phone } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 
@@ -124,15 +124,6 @@ export function Footer() {
                 aria-label={content.footer.social.facebook.label}
               >
                 <Facebook className="w-5 h-5" />
-              </a>
-              <a
-                href={content.footer.social.twitter.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors"
-                aria-label={content.footer.social.twitter.label}
-              >
-                <Twitter className="w-5 h-5" />
               </a>
             </div>
           </div>

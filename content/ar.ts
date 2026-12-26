@@ -332,10 +332,9 @@ export const content = {
       contact: 'تواصل معنا',
     },
     social: {
-      instagram: { label: 'انستقرام', url: 'https://instagram.com/trainify' },
-      tiktok: { label: 'تيك توك', url: 'https://tiktok.com/@trainify' },
-      facebook: { label: 'فيسبوك', url: 'https://facebook.com/trainify' },
-      twitter: { label: 'تويتر', url: 'https://twitter.com/trainify' },
+      instagram: { label: 'انستقرام', url: 'https://www.instagram.com/trainifypro' },
+      tiktok: { label: 'تيك توك', url: 'https://www.tiktok.com/@trainify2' },
+      facebook: { label: 'فيسبوك', url: 'https://www.facebook.com/profile.php?id=61593425440095' },
     },
     contact: {
       email: 'support@trainify.app',

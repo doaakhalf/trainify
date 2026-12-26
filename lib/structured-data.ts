@@ -8,9 +8,9 @@ export const organizationSchema = {
   logo: 'https://trainifypro.com/icon-512.png',
   description: content.meta.description,
   sameAs: [
-    'https://twitter.com/trainify',
-    'https://instagram.com/trainify',
-    'https://facebook.com/trainify',
+    'https://www.instagram.com/trainifypro',
+    'https://www.tiktok.com/@trainify2',
+    'https://www.facebook.com/profile.php?id=61593425440095',
   ],
 };
 
