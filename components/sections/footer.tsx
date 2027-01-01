@@ -75,6 +75,14 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link
+                  href="/delete-account"
+                  className="text-gray-400 hover:text-primary transition-colors"
+                >
+                  حذف الحساب
+                </Link>
+              </li>
+              <li>
                 <a
                   href="#"
                   className="text-gray-400 hover:text-primary transition-colors"
